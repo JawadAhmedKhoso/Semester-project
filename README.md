@@ -1,4 +1,4 @@
 # Semester-project
 Mine first Repository
 <br>
-Author-Jawad Ahmed
+Author-Jawad (Khoso)
